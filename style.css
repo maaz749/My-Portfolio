@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap'); 
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0e0b1e;
+  color: #fff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 10%;
+  background: radial-gradient(circle at top left, #2b2369, #0e0b1e);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.hero h1 span {
+  color: #b399ff;
+}
+
+.hero p {
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+.profile-pic img {
+   width: 170px; 
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid #b399ff;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid #b399ff;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn.primary {
+  background: #b399ff;
+  color: #0e0b1e;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: #fff;
+  color: #0e0b1e;
+}
+
+/* Sections */
+section {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+h2 {
+  color: #b399ff;
+  margin-bottom: 20px;
+}
+
+/* About */
+.about p {
+  max-width: 700px;
+  margin: 0 auto;
+  opacity: 0.85;
+}
+
+/* Skills */
+.skills-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skill {
+  background: #1b1736;
+  padding: 15px 25px;
+  border-radius: 10px;
+  border: 1px solid #b399ff;
+  font-weight: 500;
+}
+
+/* Projects */
+.project-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.project {
+  background: #1b1736;
+  padding: 25px;
+  border-radius: 15px;
+  width: 280px;
+  border: 1px solid #b399ff;
+}
+
+.project h3 {
+  color: #b399ff;
+  margin-bottom: 10px;
+}
+
+/* Contact */
+.contact-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #2b2369;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 5%;
+  }
+
+  .intro {
+    order: 2;
+  }
+
+  .profile-pic {
+    order: 1;
+    margin-bottom: 20px;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  section {
+    padding: 50px 5%;
+  }
+}
+
+/* For mobile devices (max-width: 600px) */
+@media (max-width: 600px) {
+  .hero {
+    padding: 50px 5%;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  .profile-pic img {
+    width: 130px;
+    height: 130px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .skills-box {
+    gap: 10px;
+  }
+
+  .skill {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+
+  .project {
+    width: 100%;
+  }
+
+  .contact-buttons {
+    flex-direction: column;
+  }
+}
